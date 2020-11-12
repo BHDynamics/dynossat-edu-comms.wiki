@@ -1,3 +1,12 @@
+This documentation is licensed under a
+[Creative Commons Attribution-ShareAlike 4.0 International License][cc-by-sa].
+
+[![CC BY-SA 4.0][cc-by-sa-image]][cc-by-sa]
+
+[cc-by-sa]: http://creativecommons.org/licenses/by-sa/4.0/
+[cc-by-sa-image]: https://licensebuttons.net/l/by-sa/4.0/88x31.png
+[cc-by-sa-shield]: https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg
+
 # DynOSSAT-EDU v1.0
 
 DynOSSAT-EDU is a CircuitPython compatible, open source nanosatellite development kit designed for makers, students and amateurs. Our aim is to provide the DIY and educational communities with a complete and realistic PocketQube platform (just 5x5 cm!) that includes all the necessary modules for the operation of a real nanosatellite in Low Earth Orbit (LEO) that would serve as a device for teaching, training or just driving curiosity about the philosophy and technology related to NewSpace.
