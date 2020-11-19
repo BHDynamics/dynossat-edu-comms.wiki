@@ -312,6 +312,8 @@ The satellite has two different voltage rails: 5V and 3.3V. The main voltage of 
 
 **External powering**. Just plug a 5V supply into any of the 5V pin of the PQBH40 header. Ih then will be the same as powering through USB. If you plug a 3.3V supply instead, you will not have the 5V rail available. We recommend that you also connect the SAT_PWR pin to VDD to prevent possible problems.
 
+**Important note: if you intend to use the full DynOSSAT-EDU stack, make sure to power it through the EPS! The power stages on the other boards are not rated to power the entire stack.**
+
 Finally, the reset button pulls the nRESET line of the nRF52832 and the LoRa module low, resetting them. This signal is also connected to the RESET pin of the PQBH40, so it will also reset other boards or components plugged to the bus. The exception being the EPS, since it has an independent reset line.
 
 ### Getting started with SatComms
