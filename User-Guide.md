@@ -351,7 +351,7 @@ For use with Arduino:
 
 1. If you have already configured your Arduino IDE to be able to work with DynOSSAT-EDU boards, you can skip this step. If not, please open File -> Preferences and put our JSON path into the “Additional Boards Manager URLs” box:
 
-`https://bhdynamics.github.io/board_index/package_dynossat_index.json`
+`https://bhdynamics.github.io/board_index/package_bhdynamics_index.json`
 
 ![arduino-prefs](https://i.postimg.cc/vZKzyB0G/arduino-prefs.png)
 
